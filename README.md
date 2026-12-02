@@ -1,5 +1,10 @@
 # Exp - 6(AAI) - Solving a Stochastic Grid-World Markov Decision Process Using Value Iteration and Policy Iteration
 ## By Dr. N SARAVANAN, TSML006,ASSISTANT PROFESSOR,AIML,SEC
+## Date: 21-11-2026
+
+## NAME: R RABIN
+## REG NO: 212224230213
+
 A compact Python implementation of two dynamic-programming methods for solving a stochastic grid-world Markov decision process (MDP):
 
 - **Value Iteration**
@@ -194,9 +199,8 @@ Edit these values near the top of the script to experiment with other MDPs:
 - The policy grid includes a label for every non-terminal coordinate, including the blocked coordinate. Since that cell cannot be entered, its displayed action is not part of the reachable environment.
 
 ## Program
-
-```
-
+```py
+# exp 6
 import numpy as np
 
 # 1. Setup Grid Dimensions
@@ -305,11 +309,12 @@ for r in range(rows):
     for c in range(cols):
         p_grid[r, c] = policy[(r, c)]
 print(np.flipud(p_grid))
+
 ```
 
-## Output
+## output
 
-<img width="742" height="211" alt="640685986-716992e9-759a-457c-9f2c-d553c8210419" src="https://github.com/user-attachments/assets/756daf34-3e4b-4936-9095-4982f5827659" />
+![img](https://github.com/Girithickrohan/EXP-6-AAI-SOLVING-SDP/blob/main/Screenshot%202026-11-18%20091010.png)
 
 ## Result
 
